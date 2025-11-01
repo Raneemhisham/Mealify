@@ -1,0 +1,67 @@
+:root:has(.nav-icons input:checked){
+     --color-7:#fff;
+    --color-primary:#fff;
+   --color-secondary:#9f9f9f;
+    --color-2:rgb(193,126,31);
+     --color-6:#252525;
+    --color-4:#202020;
+   --color-3:rgb(224, 144, 31);
+}
+
+body:has(.nav-icons input:checked) .nav{
+    background-color: #171717;
+}
+
+body:has(.nav-icons input:checked) .nav-icons .fas{
+    display: none;
+}
+
+body:has(.nav-icons input:checked) .nav-icons .far{
+    display: block;
+}
+
+body:has(.nav-icons input:checked) .chefs-card{
+    background-color: #171717;
+}
+
+body:has(.nav-icons input:checked) .chefs-card .chef-img::before{
+    background-image: url(./images/team-shape-dark.svg);
+}
+
+body:has(.nav-icons input:checked) .contact-icon{
+    background-color: #171717;
+}
+
+
+
+body:has(.nav-icons input:checked) form{
+    background-color: #171717;
+}
+
+body:has(.nav-icons input:checked) .footer{
+    color: var( --color-primary);
+}
+
+body:has(.nav-icons input:checked) .quick-Links ul li a{
+    color: var( --color-primary);
+}
+
+body:has(.nav-icons input:checked) .icons-left1 ul li a{
+    color: var( --color-primary);
+}
+
+body:has(.nav-icons input:checked) .right3 ul li a{
+    color: var( --color-primary);
+}
+
+body:has(.nav-icons input:checked) .quick-Links ul li:hover{
+    background-color: var(     --color-6);
+}
+
+body:has(.nav-icons input:checked) .caption h2{
+    color: var( --color-primary);
+}
+
+body:has(.nav-icons input:checked) .caption p{
+    color: var( --color-primary);
+}
